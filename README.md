@@ -1,16 +1,39 @@
-## Hi there 👋
+# 👋 Hi, I'm Simranjit Kaur  
 
-<!--
-**SimranMaths/SimranMaths** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Mathematics Professional | Content Creator | Labeling Expert (India)**  
 
-Here are some ideas to get you started:
+I’m passionate about mathematics, data interpretation, and educational content development.  
+Currently, I’m exploring how computational tools can make math more visual, accurate, and engaging.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🧮 Tools & Skills
+- **MATLAB** – Mathematical modeling, visualization, and analysis  
+- **LaTeX** – Academic writing and equation formatting  
+- **NumPy | pandas | Matplotlib (Python)** – Exploring numerical computation and data visualization  
+- **Java | C** – Strong foundation in programming and logic building  
+
+---
+
+### 📘 What I Work On
+- Mathematical content creation & quality labeling  
+- Educational datasets and math annotation tasks  
+- Developing examples that link math, computation, and real-world learning  
+
+---
+
+### 🌱 Currently Learning
+- Python for scientific computing  
+- Data visualization and reproducible research  
+- AI-assisted math content labeling  
+
+---
+
+### 📫 Let’s Connect
+- 📧 **Email:** simreena91@gmail.com  
+- 💼 **LinkedIn:** [linkedin.com/in/simranjit-kaur81aa70163](#)  
+- 🧠 **GitHub:** [github.com/SimranMaths](#)
+
+---
+
+⭐ *“Mathematics is not about numbers, equations, or algorithms — it’s about understanding.”*
